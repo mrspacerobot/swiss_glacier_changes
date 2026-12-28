@@ -12,7 +12,7 @@ install_pkgs <- function(pkgs){
       found <- tryCatch({ find.package(pkg); 0L },
                         error = function(e) 1L)
     }
-    if(found == 1L) message("Package \"", x, "\" could not be installed from CRAN.")
+    if(found == 1L) message("Package \"", pkg, "\" could not be installed from CRAN.")
     found
   }
   vapply(pkgs, install_one_pkg, integer(1L), USE.NAMES = TRUE)
