@@ -1,0 +1,5 @@
+# Python dependencies for glacier_data_analysis.ipynb (pandas data loading).
+# Verified to install and run with Python 3.13 on Linux (December 2026).
+# The main analysis (analysis.R) is written in R; see README.md for its packages.
+pandas==3.1.2
+jupyter==1.1.1
