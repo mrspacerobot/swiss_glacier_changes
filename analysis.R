@@ -15,7 +15,7 @@
 source("functions.R")
 
 # install necessary libraries
-used_pkgs <- c("readr", "dplyr", "ggplot2", "scales", "purrr", "tidyr", "kableExtra", "texreg") # list of used packages
+used_pkgs <- c("readr", "readxl", "dplyr", "ggplot2", "scales", "purrr", "tidyr", "kableExtra", "texreg") # list of used packages
 install_pkgs(used_pkgs) # If this function returns 0 for all packages, everything is fine
 
 # load packages

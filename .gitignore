@@ -58,3 +58,12 @@ rsconnect/
 Rplots.pdf
 *\.log
 *\.aux
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+# headless notebook runs (see README)
+executed/
